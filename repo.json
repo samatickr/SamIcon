@@ -1,0 +1,24 @@
+{
+  "name": "SamIcon",
+  "description": "SamIcon test source for JinSB",
+  "packages": [
+    {
+      "id": "com.samatickr.samicon-test",
+      "name": "SamIcon Test",
+      "version": "1.0.0",
+      "author": "samatickr",
+      "description": "A harmless test package to verify that JinSB can read this source.",
+      "section": "Utilities",
+      "prefs": [
+        {
+          "key": "info",
+          "title": "SamIcon Test",
+          "kind": "note",
+          "note": "This is only a source test. It does not change SpringBoard or app icons."
+        }
+      ],
+      "script": "log(\"[SamIcon] source loaded successfully\");",
+      "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAdElEQVR4nO3QsQlAIRBEQcuxNRu3DX8uCCbnv4N5sOkG05okSdKhPuaqPAAAAAAAAAAAgHCA1wEAAAAAAABFAG4/IgYAAAAAvwNEBAAAAAAAACQCiBgAAADqALwOAAAAAAAASASQdQAAAAAAAAAAAJIkSXsf0NUHSTNtbjYAAAAASUVORK5CYII="
+    }
+  ]
+}
