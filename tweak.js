@@ -1,12 +1,8 @@
-(() => {
-    console.log("[SamIcon] Tweak loaded!");
+(function () {
+    "use strict";
 
-    const style = document.createElement("style");
-    style.textContent = `
-        .samicon-test {
-            display: none;
-        }
-    `;
-
-    document.documentElement.appendChild(style);
+    // Safe source test: no hooks, no file writes, no UI changes.
+    try {
+        console.log("[SamIcon] source package loaded");
+    } catch (_) {}
 })();

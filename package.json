@@ -1,7 +1,9 @@
 {
-  "name": "SamIcon",
+  "id": "samicon-test",
+  "name": "SamIcon Test",
   "version": "1.0.0",
-  "description": "SamIcon tweak for JinSB",
+  "description": "Inert test package for checking source structure",
   "author": "samatickr",
-  "main": "tweak.js"
+  "script": "tweak.js",
+  "prefs": "prefs.json"
 }
